@@ -10,10 +10,7 @@ class SystemLock:
 
         try:
             subprocess.run(
-                [
-                    "pmset",
-                    "displaysleepnow",
-                ],
+                ["open", "-a", "ScreenSaverEngine"],
                 check=True,
                 timeout=5,
             )

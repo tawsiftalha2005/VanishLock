@@ -3,7 +3,7 @@ import { useState } from 'react'
 import {
   LayoutDashboard, Shield, Settings, Download, Lock, Camera,
   Hand, Footprints, SlidersHorizontal, Pause, Play, ChevronDown,
-  Monitor, Apple, CheckCircle2, X, Laptop, ShieldCheck
+  Monitor, Apple, CheckCircle2, X, Laptop, ShieldCheck, Mail, BookOpen
 } from 'lucide-react'
 
 import vanishLogo from './assets/WhatsApp Image 2026-12-29 at 9.37.34 PM.jpeg'
@@ -394,6 +394,20 @@ function App() {
         subtitle="Choose the version compatible with your computer."
       />
 
+      <section className="panel glass user-manual-card">
+        <div className="panel-heading">
+          <span className="panel-icon"><BookOpen size={19} /></span>
+          <h3>How to Use VanishLock</h3>
+        </div>
+        <a
+          className="small-button manual-download-button"
+          href="/VanishLock-User-Manual.pdf"
+          download
+        >
+          <Download size={15} /> Download User Manual
+        </a>
+      </section>
+
       <div className="download-platforms">
         <section className="panel glass platform-card">
           <Apple size={28} />
@@ -498,6 +512,16 @@ function App() {
             <small>@VanishLook All Rights Reserved.</small>
           </footer>
         </main>
+      </div>
+
+      <div className="floating-contact">
+        <p>Have any questions, queries, or improvement suggestions?</p>
+        <a
+          href="mailto:dev.logic.swe@gmail.com?subject=VanishLock%20Feedback"
+          aria-label="Email VanishLock developer"
+        >
+          <Mail size={22} />
+        </a>
       </div>
 
       {modal && (
