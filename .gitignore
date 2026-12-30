@@ -33,3 +33,5 @@ dist/
 .coverage
 htmlcov/
 node_modules/
+
+App.jsx.*-backup-*.jsx
