@@ -35,3 +35,8 @@ htmlcov/
 node_modules/
 
 App.jsx.*-backup-*.jsx
+
+# Temporary backups and packaging
+*.backup
+dmg-staging/
+assets/*.iconset/
