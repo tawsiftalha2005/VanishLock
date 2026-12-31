@@ -415,12 +415,12 @@ function App() {
           <p className="muted">
             Exclusively for Apple Silicon Macs (M1, M2, M3, M4 and newer).
           </p>
-          <button
+          <a
             className="small-button"
-            onClick={() => setModal('Mac')}
+            href="https://github.com/tawsiftalha2005/VanishLock/releases/download/v1.0.0/VanishLock-macOS-arm64.dmg"
           >
             Download for Mac <Download size={14} />
-          </button>
+          </a>
         </section>
 
         <section className="panel glass platform-card">
@@ -429,12 +429,12 @@ function App() {
           <p className="muted">
             For Windows 10 and Windows 11 computers.
           </p>
-          <button
+          <a
             className="small-button"
-            onClick={() => setModal('Windows')}
+            href="https://github.com/tawsiftalha2005/VanishLock/releases/download/v1.0.0/VanishLock-Windows-x64.zip"
           >
             Download for Windows <Download size={14} />
-          </button>
+          </a>
         </section>
       </div>
     </>
