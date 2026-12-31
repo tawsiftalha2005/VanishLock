@@ -418,7 +418,7 @@ function App() {
           </p>
           <a
             className="small-button"
-            href="https://github.com/tawsiftalha2005/VanishLock/releases/download/v1.0.0/VanishLock-macOS-arm64.dmg"
+            href="https://github.com/tawsiftalha2005/VanishLock/releases/download/v1.0.1/VanishLock-macOS-arm64-v1.0.1.dmg"
           >
             Download for Mac <Download size={14} />
           </a>
