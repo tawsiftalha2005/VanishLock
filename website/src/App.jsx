@@ -1,9 +1,10 @@
 
 import { useState } from 'react'
+import { siApple } from 'simple-icons'
 import {
   LayoutDashboard, Shield, Settings, Download, Lock, Camera,
   Hand, Footprints, SlidersHorizontal, Pause, Play, ChevronDown,
-  Monitor, Apple, CheckCircle2, X, Laptop, ShieldCheck, Mail, BookOpen
+  CheckCircle2, X, Laptop, ShieldCheck, Mail, BookOpen
 } from 'lucide-react'
 
 import vanishLogo from './assets/WhatsApp Image 2026-12-29 at 9.37.34 PM.jpeg'
@@ -410,7 +411,7 @@ function App() {
 
       <div className="download-platforms">
         <section className="panel glass platform-card">
-          <Apple size={28} />
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-label="Apple logo" role="img"><path d={siApple.path} /></svg>
           <h3>Install on a Mac</h3>
           <p className="muted">
             Exclusively for Apple Silicon Macs (M1, M2, M3, M4 and newer).
@@ -424,7 +425,7 @@ function App() {
         </section>
 
         <section className="panel glass platform-card">
-          <Monitor size={28} />
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-label="Microsoft Windows logo" role="img"><path d="M0 3.4 9.7 2v8.8H0V3.4Zm10.9-1.6L24 0v10.8H10.9V1.8ZM0 12h9.7v8.8L0 19.4V12Zm10.9 0H24V24l-13.1-1.8V12Z" /></svg>
           <h3>Install on Windows</h3>
           <p className="muted">
             For Windows 10 and Windows 11 computers.
